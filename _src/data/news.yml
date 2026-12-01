@@ -2,7 +2,7 @@
 # text에는 <a href="...">, <i> 같은 HTML을 쓸 수 있습니다.
 
 - date: "2026.11"
-  text: "AI 기반 공정 변수 변조 탐지 논문을 <i>Nuclear Engineering and Technology</i>에 게재하였습니다."
+  text: 'AI 기반 공정 변수 변조 탐지 <a href="https://doi.org/10.1016/j.net.2026.104855">논문</a>을 <i>Nuclear Engineering and Technology</i>에 게재하였습니다.'
 
 - date: "2026.10"
   text: '<i>Nuclear Engineering and Technology</i>에 게재한 <a href="https://doi.org/10.1016/j.net.2023.06.009">논문</a>이 학회지 우수논문 금상을 수상했습니다.'
